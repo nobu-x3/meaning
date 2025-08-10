@@ -38,14 +38,13 @@ static size_t write_callback(void *contents, size_t size, size_t nmemb, void *us
 
 int main(int argc, char **argv) {
 	if (argc != 2) {
-		sprintf(stderr, "Just input the word you want the definition of.\n");
-		sprintf(stdout, "Just input the word you want the definition of.\n");
-		return 1;
+		printf("Usage: meaning WORD\n\t WORD - the word to lookup definition of.\n");
+		return 0;
 	}
-    if(strcmp(argv[1], "-h") == 0) {
-        printf("Usage: meaning WORD\n\t WORD - the word to lookup definition of.\n");
-        return 0;
-    }
+	if (strcmp(argv[1], "-h") == 0) {
+		printf("Usage: meaning WORD\n\t WORD - the word to lookup definition of.\n");
+		return 0;
+	}
 	CURL *curl;
 	CURLcode res;
 	Memory chunk = {0};
