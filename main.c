@@ -42,6 +42,10 @@ int main(int argc, char **argv) {
 		sprintf(stdout, "Just input the word you want the definition of.\n");
 		return 1;
 	}
+    if(strcmp(argv[1], "-h") == 0) {
+        printf("Usage: meaning WORD\n\t WORD - the word to lookup definition of.\n");
+        return 0;
+    }
 	CURL *curl;
 	CURLcode res;
 	Memory chunk = {0};
