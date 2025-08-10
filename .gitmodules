@@ -1,0 +1,4 @@
+[submodule "cJSON"]
+	path = cJSON
+	url = https://github.com/DaveGamble/cJSON.git
+    branch = v1.7.18

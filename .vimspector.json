@@ -1,0 +1,17 @@
+{
+    "configurations": {
+        "Launch Debug": {
+            "adapter": "CodeLLDB",
+            "configuration": {
+                "request": "launch",
+                "program": "${workspaceFolder}/bin/meaning_debug",
+                "args": ["park"],
+                "cwd": "${workspaceFolder}/bin",
+                "environment": [],
+                "stopOnEntry": false,
+                "terminal": "integrated",
+                "targetArchitecture": "x86_64"
+            }
+        }
+    }
+}
